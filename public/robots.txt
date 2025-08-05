@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://avanceit.com.au/sitemap.xml
